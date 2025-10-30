@@ -1,0 +1,39 @@
+package com.rois.pos4
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+// nama tabel adalah "penduduk"
+@Entity(tableName = "penduduk")
+data class Penduduk(
+    @PrimaryKey(autoGenerate = true)
+    val id: Int = 0,
+
+    @ColumnInfo(name = "nama")
+    val nama: String,
+
+    @ColumnInfo(name = "nik")
+    val nik: String,
+
+    @ColumnInfo(name = "kabupaten")
+    val kabupaten: String,
+
+    @ColumnInfo(name = "kecamatan")
+    val kecamatan: String,
+
+    @ColumnInfo(name = "desa")
+    val desa: String,
+
+    @ColumnInfo(name = "rt")
+    val rt: String,
+
+    @ColumnInfo(name = "rw")
+    val rw: String,
+
+    @ColumnInfo(name = "gender")
+    val gender: String,
+
+    @ColumnInfo(name = "status")
+    val status: String
+)
